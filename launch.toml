@@ -1,0 +1,12 @@
+[project]
+name = "Backup Handler"
+package = "backup_handler"
+venv = ".venv"
+default = "cli"
+elevate = false
+
+[commands]
+cli = { cmd = ["python", "-m", "backup_handler.cli"], description = "Command-line interface" }
+tui = { cmd = ["python", "-m", "backup_handler.tui"], description = "Interactive Textual TUI" }
+all = { cmd = ["python", "-m", "backup_handler.cli", "profile", "--all"], description = "Run all profiles" }
+list = { cmd = ["python", "-m", "backup_handler.cli", "profile", "--list"], description = "List profiles" }

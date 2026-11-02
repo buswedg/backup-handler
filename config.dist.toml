@@ -1,0 +1,25 @@
+[global]
+# System paths
+seven_zip_path = "C:\\Program Files\\7-Zip\\7z.exe"
+
+# Global Strategy Defaults (inherited by all profiles and configs unless overridden)
+default_mode = "copy"                            # "copy" | "mirror" | "versioning"
+default_archive = false                          # Compress directly into .7z
+default_archive_versions = false                 # Compress historical version folders into .7z
+default_archive_encrypt = false                  # Encrypt .7z archives using BACKUP_PASSWORD from .env
+default_retention = 20                           # Historical version count to keep
+
+# Global Watcher Defaults
+default_watch = false                            # Enable real-time change watcher by default
+default_interval = 3600                          # Scheduled interval in seconds
+default_watch_interval = 30                      # Real-time polling cadence in seconds
+default_debounce = 5                             # Quiet period (seconds) before running backup on change
+default_min_interval = 0                         # Minimum cooldown (seconds) between backups
+
+# Global Ignore Patterns (automatically applied across ALL profiles and configs)
+default_ignore_list = [
+    "*.tmp",
+    "desktop.ini",
+    "Thumbs.db",
+    "~*"
+]

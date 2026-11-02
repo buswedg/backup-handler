@@ -1,0 +1,26 @@
+profile = "Default Backup"
+description = "Standard personal file backup profile"
+
+# Optional Profile-level defaults (overrides config.toml global settings for all configs below):
+# mode = "versioning"
+# archive = true
+# retention = 10
+# watch = true
+# interval = 30
+# debounce = 5
+# ignore_list = [ "*.log", "crashdumps" ]
+
+[configs.documents]
+source = "C:\\Users\\<username>\\Documents"
+destination = "D:\\Backups\\Personal\\Documents"
+mode = "mirror"
+archive = false
+ignore_list = [
+    "Downloads",
+    "My Games"
+]
+# Optional config-level overrides (overrides profile and global settings):
+# watch = true          # back up only when the source changes
+# interval = 3600       # poll cadence / run cadence in seconds
+# debounce = 10         # seconds the source must stay unchanged before a watch backup runs
+# min_interval = 0      # minimum seconds between backups even under constant change
